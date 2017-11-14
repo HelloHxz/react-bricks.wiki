@@ -1,6 +1,7 @@
 # mobx
 
-`class Todo {
+```
+class Todo {
     id = Math.random();
     constructor(content) {
 		extendObservable(this, {
@@ -18,4 +19,4 @@ class TodoList {
 		    }
 		})
 	}
-}`
+}```
